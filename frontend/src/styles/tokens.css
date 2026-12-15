@@ -1,0 +1,30 @@
+:root {
+  /* Institutional Trust Palette */
+  --bg-canvas: #ffffff;
+  --bg-surface: #f8fafc;
+  --text-heading: #0b132b;
+  --text-body: #475569;
+  --text-muted: #64748b;
+
+  --btn-primary: #0f172a;
+  --btn-primary-hover: #1e293b;
+  --accent-blue: #1e40af;
+
+  --status-success: #059669;
+  --status-warning: #d97706;
+  --status-alert: #dc2626;
+
+  --border-hairline: #e2e8f0;
+  --focus-ring: #1e40af;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
