@@ -1,22 +1,17 @@
 # VexelCore Frontend
 
-On-device payment security SDK product site & interactive prototype built with Vite, React, TypeScript, and Tailwind CSS.
+Developer run notes for the VexelCore web application. See the [root README](../README.md) for architecture, screenshots, and full documentation.
 
-## Local Development
-
-```bash
-npm install
-npm run dev
-```
-
-## Quality Checks
+## Commands
 
 ```bash
-npm run lint
-npm run typecheck
-npm test
-npm run build
-npm run preview
+npm install       # Install dependencies
+npm run dev       # Start Vite dev server
+npm run build     # Type-check and build production bundle to dist/
+npm run preview   # Preview production build
+npm test          # Run Vitest unit tests
+npm run lint      # Run ESLint
+npm run typecheck # Run TypeScript check
 ```
 
 ## Environment Variables
@@ -24,12 +19,4 @@ npm run preview
 Copy `.env.example` to `.env`:
 
 - `VITE_API_MODE`: `mock` (default) or `live`
-- `VITE_API_URL`: Backend base URL when `VITE_API_MODE=live` (unused in `mock` mode)
-
-## Deploying to Vercel
-
-- **Root Directory**: `frontend`
-- **Build Command**: `npm run build`
-- **Output Directory**: `dist`
-- **SPA Routing**: Configured via `vercel.json`
-- **Environment Variables**: `VITE_API_MODE=mock` (or `live` with `VITE_API_URL` set)
+- `VITE_API_URL`: Backend base URL when `VITE_API_MODE=live`
