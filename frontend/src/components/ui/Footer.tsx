@@ -1,4 +1,6 @@
 import { Link } from 'react-router';
+import { BRAND } from '../../config/brand';
+import { AboutDemoPopover } from './AboutDemoPopover';
 import { Logo } from './Logo';
 
 export function Footer() {
@@ -10,44 +12,41 @@ export function Footer() {
             <Logo />
             <p className="mt-3 max-w-md text-sm text-body">
               On-device payment security SDK for banks and UPI apps. Spots coercive smishing,
-              rogue accessibility apps, and call-forwarding hijacks before funds leave.
-            </p>
-            <p className="mt-3 font-mono text-xs text-muted">
-              Frontend prototype · Raw text never leaves the device
+              rogue apps, and call-forwarding hijacks before funds leave.
             </p>
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-heading">Interactive Proof</h3>
+            <h3 className="text-sm font-semibold text-heading">Workspace</h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
-                <Link to="/live-demo" className="text-body hover:text-accent">
-                  Live Intent &amp; Link Demo
+                <Link to="/app/scanner" className="text-body hover:text-accent">
+                  Intent Scanner
                 </Link>
               </li>
               <li>
-                <Link to="/attack-simulator" className="text-body hover:text-accent">
+                <Link to="/app/simulator" className="text-body hover:text-accent">
                   Attack Simulator
                 </Link>
               </li>
               <li>
-                <Link to="/soc-console" className="text-body hover:text-accent">
-                  Bank SOC Console
+                <Link to="/app/soc" className="text-body hover:text-accent">
+                  Bank Console
                 </Link>
               </li>
               <li>
                 <Link to="/roi" className="text-body hover:text-accent">
-                  ROI Projection
+                  ROI Calculator
                 </Link>
               </li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-heading">Engineering &amp; Trust</h3>
+            <h3 className="text-sm font-semibold text-heading">Documentation</h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
-                <Link to="/sdk" className="text-body hover:text-accent">
+                <Link to="/docs" className="text-body hover:text-accent">
                   SDK Integration
                 </Link>
               </li>
@@ -70,11 +69,15 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col justify-between gap-3 border-t border-border pt-6 text-xs text-muted sm:flex-row">
-          <p>© {new Date().getFullYear()} VexelCore. Prototype evaluation build.</p>
-          <p>
-            Designed to align with RBI digital payment security controls and OWASP MASVS. Not certified.
-          </p>
+        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-border pt-6 text-xs text-muted sm:flex-row sm:items-center">
+          <div className="space-y-1">
+            <p>© {new Date().getFullYear()} {BRAND.name}.</p>
+            <p>
+              Designed to align with RBI digital payment security controls and OWASP MASVS. Not
+              certified.
+            </p>
+          </div>
+          <AboutDemoPopover />
         </div>
       </div>
     </footer>

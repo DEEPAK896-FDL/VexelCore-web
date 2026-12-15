@@ -16,7 +16,8 @@ async function checkLocalModelAvailable(): Promise<boolean> {
       method: 'HEAD',
       cache: 'no-store',
     });
-    modelAvailable = response.ok;
+    const contentType = response.headers.get('content-type') ?? '';
+    modelAvailable = response.ok && contentType.includes('application/json');
   } catch {
     modelAvailable = false;
   }

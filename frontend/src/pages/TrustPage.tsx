@@ -66,8 +66,8 @@ export default function TrustPage() {
         </div>
 
         {/* Interactive SVG Architecture Diagram */}
-        <div className="mt-8 rounded-card border border-border bg-surface p-6 shadow-card">
-          <div className="overflow-x-auto">
+        <div className="mt-8 w-full min-w-0 rounded-card border border-border bg-surface p-6 shadow-card">
+          <div className="w-full min-w-0 overflow-x-auto">
             <svg
               viewBox="0 0 960 300"
               className="w-full min-w-[720px]"
@@ -232,9 +232,9 @@ export default function TrustPage() {
 
         {/* Data-flow & Threat model tables */}
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
-          <div>
+          <div className="min-w-0">
             <h2 className="font-display text-2xl font-bold text-heading">Data-flow boundary</h2>
-            <div className="mt-4 overflow-hidden rounded-card border border-border bg-canvas shadow-card">
+            <div className="mt-4 overflow-x-auto rounded-card border border-border bg-canvas shadow-card">
               <table className="w-full text-left text-sm">
                 <thead className="border-b border-border bg-surface text-xs uppercase tracking-wider text-heading">
                   <tr>
@@ -260,9 +260,9 @@ export default function TrustPage() {
             </div>
           </div>
 
-          <div>
+          <div className="min-w-0">
             <h2 className="font-display text-2xl font-bold text-heading">Threat model</h2>
-            <div className="mt-4 overflow-hidden rounded-card border border-border bg-canvas shadow-card">
+            <div className="mt-4 overflow-x-auto rounded-card border border-border bg-canvas shadow-card">
               <table className="w-full text-left text-sm">
                 <thead className="border-b border-border bg-surface text-xs uppercase tracking-wider text-heading">
                   <tr>

@@ -5,7 +5,7 @@ import { RiskRing } from '../ui/RiskRing';
 
 type Phase = 'sms' | 'scoring' | 'paused';
 
-export function HeroAnimatedPhone() {
+export function HeroAnimatedPhone({ dark = false }: { dark?: boolean }) {
   const [phase, setPhase] = useState<Phase>(() =>
     typeof window !== 'undefined' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -42,7 +42,7 @@ export function HeroAnimatedPhone() {
 
   return (
     <div className="relative">
-      <PhoneFrame statusLabel="09:41">
+      <PhoneFrame statusLabel="09:41" dark={dark}>
         <div className="flex h-[400px] flex-col justify-between p-3.5">
           {/* Top SMS card */}
           <div className="rounded-lg border border-border bg-canvas p-3 shadow-card">

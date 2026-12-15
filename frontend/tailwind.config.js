@@ -6,6 +6,10 @@ export default {
       colors: {
         canvas: 'var(--bg-canvas)',
         surface: 'var(--bg-surface)',
+        midnight: {
+          DEFAULT: 'var(--bg-midnight)',
+          card: 'var(--bg-midnight-card)',
+        },
         heading: 'var(--text-heading)',
         body: 'var(--text-body)',
         muted: 'var(--text-muted)',
@@ -38,7 +42,9 @@ export default {
         btn: '8px',
       },
       boxShadow: {
-        card: '0 1px 2px rgba(15, 23, 42, 0.04)',
+        card: 'var(--shadow-sm)',
+        'card-md': 'var(--shadow-md)',
+        'card-lg': 'var(--shadow-lg)',
       },
     },
   },

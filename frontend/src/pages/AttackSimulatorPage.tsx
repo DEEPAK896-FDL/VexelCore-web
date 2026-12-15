@@ -100,21 +100,21 @@ export default function AttackSimulatorPage() {
       (composite.decision !== 'allow' && biometricResolved !== 'approved'));
 
   return (
-    <div className="section-band bg-canvas">
-      <div className="mx-auto max-w-content px-4 sm:px-6">
-        <div className="rounded-btn border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs font-medium text-amber-950">
-          Simulated device signals. The Android/iOS SDK is not part of this web prototype.
-        </div>
-
-        <div className="mt-6 flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-end">
-          <div>
-            <h1 className="font-display text-3xl font-bold text-heading sm:text-4xl">
+    <div className="mx-auto max-w-content">
+      <div className="flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-end">
+        <div>
+          <div className="flex items-center gap-2.5">
+            <h1 className="font-display text-2xl font-bold text-heading sm:text-3xl">
               Attack Simulator
             </h1>
-            <p className="mt-2 max-w-2xl text-body">
-              Compare how a coerced payment unfolds with VexelCore OFF versus ON.
-            </p>
+            <span className="rounded border border-amber-200 bg-amber-50 px-2 py-0.5 font-mono text-[11px] font-medium text-amber-900">
+              Simulated
+            </span>
           </div>
+          <p className="mt-1.5 max-w-2xl text-sm text-body">
+            Compare how a coerced payment unfolds with VexelCore OFF versus ON.
+          </p>
+        </div>
 
           <div className="flex items-center gap-3 rounded-card border border-border bg-surface p-2">
             <span className="pl-2 text-xs font-semibold uppercase tracking-wider text-muted">
@@ -420,6 +420,5 @@ export default function AttackSimulatorPage() {
           </div>
         </div>
       </div>
-    </div>
   );
 }

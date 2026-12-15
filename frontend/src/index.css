@@ -47,15 +47,27 @@
   }
 }
 
+.h1-hero {
+  font-size: clamp(44px, 6.5vw, 76px);
+  line-height: 1.05;
+  font-weight: 700;
+}
+
+.h2-section {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.12;
+  font-weight: 700;
+}
+
 .section-band {
-  padding-top: 56px;
-  padding-bottom: 56px;
+  padding-top: 64px;
+  padding-bottom: 64px;
 }
 
 @media (min-width: 768px) {
   .section-band {
-    padding-top: 96px;
-    padding-bottom: 96px;
+    padding-top: 112px;
+    padding-bottom: 112px;
   }
 }
 
@@ -64,4 +76,22 @@
     linear-gradient(to right, rgba(226, 232, 240, 0.55) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(226, 232, 240, 0.55) 1px, transparent 1px);
   background-size: 48px 48px;
+}
+
+.midnight-dot-grid {
+  background-color: var(--bg-midnight);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.card-lift {
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }

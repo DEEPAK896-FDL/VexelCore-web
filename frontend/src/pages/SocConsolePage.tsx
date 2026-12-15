@@ -99,8 +99,8 @@ export default function SocConsolePage() {
               </p>
             </div>
           </div>
-          <span className="rounded-btn border border-amber-200 bg-amber-50 px-3 py-1 font-mono text-xs font-medium text-amber-950">
-            Simulated data
+          <span className="rounded border border-amber-200 bg-amber-50 px-2.5 py-0.5 font-mono text-[11px] font-medium text-amber-900">
+            Simulated
           </span>
         </div>
       </div>
@@ -211,7 +211,7 @@ export default function SocConsolePage() {
         </aside>
 
         {/* Main workspace */}
-        <div className="space-y-6 lg:col-span-9">
+        <div className="min-w-0 space-y-6 lg:col-span-9">
           {/* KPI cards */}
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             <div className="rounded-card border border-border bg-canvas p-4 shadow-card">

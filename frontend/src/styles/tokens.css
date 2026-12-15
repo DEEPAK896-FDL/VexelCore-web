@@ -2,9 +2,12 @@
   /* Institutional Trust Palette */
   --bg-canvas: #ffffff;
   --bg-surface: #f8fafc;
+  --bg-midnight: #0b132b;
+  --bg-midnight-card: #0f172a;
   --text-heading: #0b132b;
   --text-body: #475569;
   --text-muted: #64748b;
+  --text-on-dark: #cbd5e1;
 
   --btn-primary: #0f172a;
   --btn-primary-hover: #1e293b;
@@ -15,7 +18,12 @@
   --status-alert: #dc2626;
 
   --border-hairline: #e2e8f0;
+  --border-on-dark: rgba(255, 255, 255, 0.1);
   --focus-ring: #1e40af;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 16px 40px rgba(11, 19, 43, 0.12), 0 2px 8px rgba(11, 19, 43, 0.06);
 }
 
 @media (prefers-reduced-motion: reduce) {

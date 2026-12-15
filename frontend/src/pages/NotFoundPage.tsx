@@ -15,7 +15,7 @@ export default function NotFoundPage() {
           Page not found
         </h1>
         <p className="mt-3 text-body">
-          The route you requested does not exist in this VexelCore prototype.
+          The page you requested does not exist.
         </p>
         <div className="mt-6 flex justify-center gap-3">
           <Link

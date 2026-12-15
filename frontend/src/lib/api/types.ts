@@ -72,6 +72,34 @@ export interface PilotRequestResponse {
   createdAt: string;
 }
 
+export type UserRole = 'bank_analyst' | 'developer' | 'evaluator';
+
+export interface AuthUser {
+  id: string;
+  name: string;
+  email: string;
+  role: UserRole;
+}
+
+export interface LoginInput {
+  email: string;
+  password: string;
+}
+
+export interface SignupInput {
+  name: string;
+  email: string;
+  password: string;
+  role: UserRole;
+}
+
+export interface AuthApi {
+  login(input: LoginInput): Promise<AuthUser>;
+  signup(input: SignupInput): Promise<AuthUser>;
+  logout(): Promise<void>;
+  me(): Promise<AuthUser | null>;
+}
+
 export interface HealthResponse {
   status: 'ok';
   mode: 'mock' | 'live';

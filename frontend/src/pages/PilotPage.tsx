@@ -57,15 +57,11 @@ export default function PilotPage() {
     <div className="section-band bg-canvas">
       <div className="mx-auto max-w-content px-4 sm:px-6">
         <div className="mx-auto max-w-2xl">
-          <span className="font-mono text-xs font-semibold uppercase tracking-wider text-accent">
-            Pilot onboarding
-          </span>
           <h1 className="mt-2 font-display text-3xl font-bold text-heading sm:text-4xl">
             Request a Pilot
           </h1>
           <p className="mt-2 text-body">
-            Phase 1 prototype stores your request locally in browser storage. Phase 2 will submit
-            directly to the VexelCore onboarding API.
+            Submit your team details to request sandbox SDK access and schedule a technical walkthrough.
           </p>
 
           {submittedNote && (
